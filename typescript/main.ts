@@ -5,3 +5,12 @@ export const canvas = document.getElementById('gameCanvas') as HTMLCanvasElement
 export const ctx = canvas.getContext("2d")!;
 
 maps.initBaseArea()
+
+document.getElementById('startNewGame')?.addEventListener('click',()=>{
+    document.getElementById('mainMenu')!.style.display = 'none';
+    document.getElementById('inGameMain')!.style.display = 'block';
+})
+
+document.getElementById('loadSavedGame')?.addEventListener('click',()=>{
+    alert("Not available yet.")
+})

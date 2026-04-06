@@ -1,8 +1,39 @@
+.btn {
+  background-color: #3a3a3a;
+  color: #fff;
+  padding: 5px;
+  border: solid 2px #fff;
+  font-size: large;
+  font-family: "Tiny5", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.btn:hover {
+  border: dashed 2px;
+}
+
+.btn:active {
+  opacity: 50%;
+}
+
 html, body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
   overflow-y: hidden;
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(41, 41, 41);
+  color: rgb(255, 255, 255);
+}
+
+.pixelFont {
+  font-family: "Tiny5", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 #inGameMain {
@@ -11,11 +42,25 @@ html, body {
   height: 100vh;
   padding: 0;
   margin: 0;
+  display: none;
 }
 
 #gameCanvas {
   width: 100%;
   height: 100%;
+}
+
+#mainMenu {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
 }
 
 /*# sourceMappingURL=style.css.map */
